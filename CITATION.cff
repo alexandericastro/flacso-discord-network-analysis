@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this dataset, replication code, or empirical findings in your research, please cite it as below."
+authors:
+  - family-names: "Imbaquingo Castro"
+    given-names: "Jaime Alexander"
+    orcid: "https://orcid.org/0009-0000-0000-0000"
+    affiliation: "FLACSO Ecuador · Facultad Latinoamericana de Ciencias Sociales"
+title: "Computational Replication Package: Longitudinal Network Analysis of Peer Emotional Support in Youth Digital Communities (Discord 2024–2025)"
+version: 1.0.0
+date-released: 2026-11-27
+url: "https://github.com/alexandericastro/flacso-discord-network-analysis"
+repository-code: "https://github.com/alexandericastro/flacso-discord-network-analysis"
+keywords:
+  - social network analysis
+  - computational social science
+  - peer support
+  - behavioral data mining
+  - discord
+  - flacso ecuador
+  - cyberpsychology
+license: "MIT"

@@ -1,0 +1,11 @@
+# Requirements for FLACSO Discord Network Analysis Replication Suite
+# Python 3.10+ recommended
+
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+networkx>=3.1
+matplotlib>=3.7.0
+seaborn>=0.12.0
+powerlaw>=1.5
+tqdm>=4.65.0

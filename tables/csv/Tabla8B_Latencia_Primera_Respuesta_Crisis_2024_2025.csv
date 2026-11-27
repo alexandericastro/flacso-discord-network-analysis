@@ -1,0 +1,8 @@
+﻿Franja_Apertura_Crisis,Hilos_Respondidos_n,Mediana_Espera_Minutos,P25_Minutos,P75_Minutos,Respondidos_en_Menos_de_60_min_%
+Madrugada (00:00–05:59),24,408.1,198.8,3186.2,4.2%
+Mañana (06:00–11:59),23,221.7,23.8,2723.7,39.1%
+Tarde (12:00–17:59),54,985.1,93.3,8949.9,22.2%
+Noche (18:00–23:59),72,404.1,29.8,3937.8,34.7%
+Horario Diurno Institucional (08:00–19:59),102,983.7,55.6,8949.9,27.5%
+Horario Nocturno / Fuera de Oficina (20:00–07:59),71,304.4,56.5,1343.2,26.8%
+Ventana Crítica Guardia Nocturna (21:00–04:00),53,361.6,103.8,2866.3,22.6%
