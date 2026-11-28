@@ -3,7 +3,7 @@ message: "If you use this dataset, replication code, or empirical findings in yo
 authors:
   - family-names: "Imbaquingo Castro"
     given-names: "Jaime Alexander"
-    orcid: "https://orcid.org/0009-0000-0000-0000"
+    orcid: "https://orcid.org/0009-0001-3526-946X"
     affiliation: "FLACSO Ecuador · Facultad Latinoamericana de Ciencias Sociales"
 title: "Computational Replication Package: Longitudinal Network Analysis of Peer Emotional Support in Youth Digital Communities (Discord 2024–2025)"
 version: 1.0.0
