@@ -15,15 +15,17 @@ import matplotlib.pyplot as plt
 
 sys.stdout.reconfigure(encoding='utf-8', errors='replace')
 
-BASE_DIR = r"c:\Users\Alex\Downloads\codigo actual blgospot\Dataset_Oro_2024_2025"
+BASE_DIR = os.environ.get("FLACSO_DATA_DIR", os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "data")))
 DIR_01 = os.path.join(BASE_DIR, "01_Crudo_Respaldo")
 DIR_02 = os.path.join(BASE_DIR, "02_Limpio_y_Anonimizado")
 DIR_03 = os.path.join(BASE_DIR, "03_Grafos_y_Metricas_Reales")
 DIR_04 = os.path.join(BASE_DIR, "04_Tablas_y_Figuras_Tesina")
 os.makedirs(DIR_04, exist_ok=True)
 
+HASH_SALT = os.environ.get("FLACSO_HASH_SALT", "flacso-2024-2025-study-salt")
+
 def make_user_hash(uid_str: str) -> str:
-    h = hashlib.sha256(str(uid_str).strip().encode("utf-8")).hexdigest()[:8]
+    h = hashlib.sha256(f"{HASH_SALT}:{str(uid_str).strip()}".encode("utf-8")).hexdigest()[:8]
     return f"U_{h}"
 
 def save_table_formats(df, base_name, caption, label):

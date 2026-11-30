@@ -10,7 +10,7 @@ import networkx as nx
 
 sys.stdout.reconfigure(encoding='utf-8', errors='replace')
 
-BASE_DIR = r"c:\Users\Alex\Downloads\codigo actual blgospot\Dataset_Oro_2024_2025"
+BASE_DIR = os.environ.get("FLACSO_DATA_DIR", os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "data")))
 DIR_02 = os.path.join(BASE_DIR, "02_Limpio_y_Anonimizado")
 DIR_03 = os.path.join(BASE_DIR, "03_Grafos_y_Metricas_Reales")
 DIR_04 = os.path.join(BASE_DIR, "04_Tablas_y_Figuras_Tesina")
